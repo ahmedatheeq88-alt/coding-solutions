@@ -41,9 +41,9 @@ Output: [[1,4],[2,5],[3,6]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 16.05%)  
-**Memory:** 14.8 MB (beats 99.31%)  
-**Submitted:** 2026-12-01T02:30:36.387Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 15.1 MB (beats 22.99%)  
+**Submitted:** 2026-12-01T02:33:22.237Z  
 
 ```cpp
 class Solution {
